@@ -1,0 +1,97 @@
+Family,Species,NCS 2020,body size ,no of zones
+Anabantidae ,Anabas testudineus ,LC,15,5
+Anguillidae ,Anguilla bengalensis ,NT,100,5
+Anguillidae ,Anguilla bicolor ,NT,120,4
+Aplocheilidae,Aplocheilus dayi,EN,7,1
+Aplocheilidae,Aplocheilus werneri ,EN,8,1
+Aplocheilidae,Aplocheilus parvus ,LC,5,4
+Bagridae ,Mystus ankutta ,EN,13,4
+Bagridae ,Mystus nanus ,LC,10,4
+Bagridae ,Mystus zeylanicus ,LC,20,5
+Bagridae ,Mystus gulio ,LC,20,5
+Belonidae ,Xenentodon cancila ,VU,30,4
+Channidae,Channa ara ,EN,90,4
+Channidae,Channa kelaartii ,NT,20,4
+Channidae,Channa orientalis ,VU,12,4
+Channidae,Channa punctata ,NT,20,4
+Channidae,Channa striata ,LC,70,4
+Cichlidae ,Etroplus suratensis ,LC,17.5,4
+Cichlidae ,Pseudetroplus maculatus ,LC,6,4
+Clariidae,Clarias brachysoma ,NT,50,4
+Cobitidae,Lepidocephalichthys jonklaasi ,EN,6,4
+Cobitidae,Lepidocephalichthys thermalis ,LC,6,4
+Danionidae,Amblypharyngodon grandisquammis,LC,5,4
+Danionidae,Devario annnataliae ,CR,6.4,4
+Danionidae,Devario micronema ,EN,6.4,4
+Danionidae,Devario monticola ,CR,6,4
+Danionidae,Devario pathirana ,EN,10,4
+Danionidae,Devario malabaricus ,LC,10,5
+Danionidae,Esomus thermoicos ,LC,6,5
+Danionidae,Horadandia atukorali ,VU,3,4
+Danionidae,Rasbora armitagei ,CR,6,4
+Danionidae,Rasbora dandia ,LC,10,4
+Danionidae,Rasbora microcephalus ,LC,8,4
+Danionidae,Rasbora adisi,EN,8,4
+Danionidae,Rasbora naggsi ,EN,6,4
+Danionidae,Rasbora wilpita ,VU,7,4
+Danionidae,Rasboroides pallidus,EN,4,4
+Danionidae,Rasboroides vaterifloris ,EN,4,4
+Cyprinidae ,Dawkinsia filamentosa,LC,12,4
+Cyprinidae ,Dawkinsia srilankensis ,EN,12,4
+Cyprinidae ,Garra ceylonensis ,NT,10,4
+Cyprinidae ,Garra phillipsi ,CR,10,4
+Cyprinidae ,Labeo fisheri ,EN,46,4
+Cyprinidae ,Labeo heladiva ,LC,40,4
+Cyprinidae ,Labeo lankae ,EN,35,4
+Cyprinidae ,Laubuka insularis ,EN,5,2
+Cyprinidae ,Laubuka lankensis ( OLD BOOK ),NT,6,4
+Cyprinidae ,Laubuka ruhuna ,EN,5,4
+Cyprinidae ,Laubuka varuna (OLD BOOK),EN,4.5,1
+Cyprinidae ,Pethia bandula ,CR,5,4
+Cyprinidae ,Pethia cumingii ,EN,5,4
+Cyprinidae ,Pethia melanomaculata,LC,5,4
+Cyprinidae ,Pethia nigrofasciata,VU,6,4
+Cyprinidae ,Pethia reval ,EN,4,4
+Cyprinidae ,Puntius bimaculatus ,LC,6,4
+Cyprinidae ,Puntius dorsalis,LC,15,4
+Cyprinidae ,Puntius kamalika ,EN,10,4
+Cyprinidae ,Puntius kelumi,EN,12,4
+Cyprinidae ,Puntius thermalis ,LC,10,5
+Cyprinidae ,Puntius titteya ,VU,3.5,4
+Cyprinidae ,Puntius vittatus ,LC,4,4
+Cyprinidae ,Systomus pleurotaenia ,VU,15,4
+Cyprinidae ,Systomus asoka ,CR,12,4
+Cyprinidae ,Systomus martenstyni,EN,20,4
+Cyprinidae ,Systomus sarana ,LC,20,4
+Cyprinidae ,Tor khudree ,NT,75,4
+Eleotridae,Eleotris fusca ,LC,8,4
+Gobiidae ,Sicyopus jonklaasi ,EN,5,4
+Gobiidae ,Stiphodon martenstyni ,CR,5,4
+Gobiidae ,Awaous melanocephalus ,LC,8,4
+Gobiidae ,Glossogobius giuris,LC,25,4
+Gobiidae ,Schismatogobius deraniyagalai ,EN,5,4
+Gobiidae ,Sicyopterus griseus ,EN,9.5,4
+Gobiidae ,Sicyopterus lagocephalus ,EN,8,4
+Heteropneustidae,Heteropneustes fossilis ,LC,30,4
+Mastacembelidae ,Macrognathus pentophthalmos ,CR,20,2
+Mastacembelidae ,Mastacembelus armatus ,LC,120,4
+Nemacheilidae ,Paracanthocobitis urophthalma ,EN,8,4
+Nemacheilidae ,Schistura madhavai ,CR,5,4
+Nemacheilidae ,Schistura notostigma ,NT,6,4
+Nemacheilidae ,Schistura scripta ,CR,4.5,4
+Osphronemidae ,Belontia signata ,VU,12,4
+Osphronemidae ,Malpulutta kretseri ,EN,4,4
+Osphronemidae ,Pseudosphromenus cupanus ,LC,5,4
+Siluridae ,Ompok argestes ,VU,20,4
+Siluridae ,Ompok ceylonensis ,LC,30,4
+Siluridae ,Wallago attu ,NT,180,5
+Synbranchidae,Ophichthys desilvai ,CR,40,4
+Synbranchidae,Ophisternon bengalense ,EN,20,4
+Synbranchidae,Microphis ocellatus ,EN,12,5
+Adrianichthyidae ,Oryzias carnaticus ,DD,,
+Adrianichthyidae ,Oryzias dancena ,DD,,
+Cyprinidae ,Puntius layardi ,DD,,
+Cyprinidae ,Puntius tetraspilus ,DD,,
+Gobiidae ,Oligolepis acutipennis ,DD,,
+Gobiidae ,Redigobius balteatus ,DD,,
+Gobiidae ,Redigobius bikolanus ,DD,,
