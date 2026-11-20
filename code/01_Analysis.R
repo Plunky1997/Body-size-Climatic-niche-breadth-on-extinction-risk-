@@ -1,5 +1,24 @@
 ################## For the Birds ##########
 
+## for the new reader for do the whole thing at one code run 
+
+packages <- c("tidyverse",
+              "bbmle",
+              "mgcv",
+              "DHARMa",
+              "lme4",
+              "here",
+              "mgcViz")
+
+
+installed <- packages %in% rownames(installed.packages())
+
+
+
+if (any(!installed)) {
+  install.packages(packages[!installed])
+}
+
 
 library(tidyverse)
 library(bbmle)
@@ -8,6 +27,8 @@ library(DHARMa)
 library(lme4)
 library(here)
 library(mgcViz)
+
+
 ## get the data
 
 Birds <- read.csv(here::here("data/Birds.csv"))
