@@ -169,6 +169,8 @@ bird_dharm_res <- simulateResiduals(an_model_dist)
 
 plot(bird_dharm_res)
 
+summary(an_model_dist)
+
 ## seems fine
 
 ################### Fo the MAmmals ######
@@ -313,6 +315,7 @@ plot(mam_dharm_res)
 
 ## looks okay
 
+summary(an_model_dist_mam)
 
 ## let's do the similar thing for the wingspan of the non-volant mammals
 
@@ -1364,7 +1367,7 @@ fish_an |>
 (1- exp(-0.831))*100
 
 
-(1- exp(-1.025))*100
+(1- exp(-0.989))*100
 
 
 #### 
