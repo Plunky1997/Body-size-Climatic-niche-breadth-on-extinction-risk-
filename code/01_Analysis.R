@@ -103,6 +103,10 @@ bbmle::AICctab(Rand_mod_1,
                Rand_mod_2,
                Rand_mod_3)
 
+MuMIn::AICc(Rand_mod_1,
+            Rand_mod_2,
+            Rand_mod_3)
+
 ## so the random intercept would do the job here
 ## select the random intercept and check for the models
 
@@ -130,6 +134,7 @@ an_model_null <- lme4::glmer(NCS ~ 1 + (1|Family),
 
 summary(an_model_dist)
 
+summary(an_model_dist)$coefficient
 
 
 
@@ -146,6 +151,17 @@ bbmle::AICctab(an_model_full,
                an_model_length,
                an_model_dist,
                an_model_null)
+
+write.csv(as.data.frame(summary(an_model_full)$coefficients), 
+          here::here("sup/bird_full.csv"))
+
+write.csv(as.data.frame(summary(an_model_add)$coefficients), 
+          here::here("sup/bird_add.csv"))
+
+
+write.csv(as.data.frame(summary(an_model_dist)$coefficients),
+          here::here("sup/bird_dist.csv"))
+
 ## vallidate the models
 
 
@@ -230,6 +246,10 @@ AICctab(Rand_mod_1_mam,
         Rand_mod_2_mam,
         Rand_mod_3_mam)
 
+MuMIn::AICc(Rand_mod_1_mam,
+            Rand_mod_2_mam,
+            Rand_mod_3_mam)
+
 ## it seems the family as the random structure wouldn't explain much of the variance
 
 ## without the random structure would be better to run
@@ -273,9 +293,16 @@ AICctab(an_model_full_mam,
 
 #### let's see the summary
 
+
 summary(an_model_dist_mam)
 
-summary(an_model_add_mam)
+
+write.csv(as.data.frame(summary(an_model_dist_mam)$coefficients),
+          file = here::here("sup/mam_dist.csv"))
+
+
+write.csv(as.data.frame(summary(an_model_add_mam)$coefficients),
+          file = here::here("sup/mam_add.csv"))
 
 
 ## vallidate the models
@@ -328,6 +355,10 @@ AICctab(Rand_mod_1_bat,
         Rand_mod_3_bat)
 
 
+MuMIn::AICc(Rand_mod_1_bat,
+            Rand_mod_2_bat,
+            Rand_mod_3_bat)
+
 ## it seems the family as the random structure wouldn't explain much of the variance
 
 ## without the random structure would be better to run
@@ -367,6 +398,25 @@ MuMIn::AICc(an_model_full_bat,
             an_model_length_bat,
             an_model_dist_bat,
             an_model_null_bat)
+
+
+summary(an_model_null_bat)
+
+write.csv(as.data.frame(summary(an_model_null_bat)$coefficient),
+          here::here("sup/bat_null.csv"))
+
+
+summary(an_model_full_bat)
+
+write.csv(as.data.frame(summary(an_model_full_bat)$coefficient),
+          here::here("sup/bat_full.csv"))
+
+
+
+summary(an_model_dist_bat)
+
+write.csv(as.data.frame(summary(an_model_dist_bat)$coefficient),
+          here::here("sup/bat_dist.csv"))
 
 # the null model is doing better, so wI wouldn't use this to explain the 
 # models
@@ -452,6 +502,9 @@ AICctab(Rand_mod_1_Rep,
         Rand_mod_2_Rep,
         Rand_mod_3_Rep)
 
+MuMIn::AICc(Rand_mod_1_Rep,
+             Rand_mod_2_Rep,
+             Rand_mod_3_Rep)
 
 ## model_3 ended up as the best
 
@@ -494,6 +547,15 @@ MuMIn::AICc(Rep_mod_1,
             Rep_mod_3,
             Rep_mod_4,
             Rep_mod_5)
+
+
+write.csv(as.data.frame(summary(Rep_mod_1)$coefficients), 
+          here::here("sup/Rep_full.csv"))
+
+
+
+write.csv(as.data.frame(summary(Rep_mod_2)$coefficients), 
+          here::here("sup/Rep_add.csv"))
 
 ## rep model 2 and three doing better with delta AICc less than the two and will keep the
 ## mod 2 for this
@@ -650,6 +712,12 @@ MuMIn::AICc(amph_mod_1,
             amph_mod_4,
             amph_mod_5)
 
+write.csv(as.data.frame(summary(amph_mod_2)$coefficients),
+          here::here("sup/amph_add.csv"))
+
+write.csv(as.data.frame(summary(amph_mod_4)$coefficients),
+          here::here("sup/amph_dist.csv"))
+
 ## mosel 4 doing the best job here so use this to use in the analysis
 
 str(amph_an)
@@ -787,6 +855,9 @@ MuMIn::AICc(fish_mod_1,
             fish_mod_4,
             fish_mod_5)
 
+
+
+
 ## model two showed as the best one so use it to vallidate
 
 res_fish <- DHARMa::simulateResiduals(fish_mod_2)
@@ -808,6 +879,9 @@ fish_quad <- glm(NCS ~ (log_body_size + I(log_body_size^2)) + no.of.zones,
 
 
 AICctab(fish_quad, fish_mod_2)
+
+
+MuMIn::AICc(fish_quad)
 
 # still model 2 is doing better check the residuals
 
@@ -846,6 +920,10 @@ fish_quad_2<- glm(NCS ~ log_body_size + (no.of.zones + I(no.of.zones^2)),
 
 AICctab(fish_quad_2,
         fish_mod_2)
+
+
+MuMIn::AICc(fish_quad_2,
+            fish_mod_2)
 
 ## nope
 
@@ -900,7 +978,34 @@ plot(res_fish_add)
 ## and I would keep the normal selected model here, the fish_model_2
 
 
+summary(fish_mod_1)
+
+
+write.csv(as.data.frame(summary(fish_mod_1)$coefficients),
+          here::here("sup/fish_full.csv"))
+
 summary(fish_mod_2)
+
+write.csv(as.data.frame(summary(fish_mod_2)$coefficients),
+          here::here("sup/fish_add.csv"))
+
+summary(fish_quad)
+
+write.csv(as.data.frame(summary(fish_quad)$coefficients),
+          here::here("sup/fish_quad.csv"))
+
+
+summary(fish_quad_2)
+
+write.csv(as.data.frame(summary(fish_quad_2)$coefficients),
+          here::here("sup/fish_quad_dist.csv"))
+
+
+
+summary(model_list_fish_gam$`3`)
+
+summary(model_list_fish_gam$`4`)
+
 
 ## both showed a significant effect on the NCS
 
