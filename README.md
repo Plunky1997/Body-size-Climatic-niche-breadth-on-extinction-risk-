@@ -15,62 +15,73 @@ Few studies have focused on assessing the role of intrinsic traits in determinin
 ### data
 
    * [Birds.csv](./data/Birds.csv) Table representing the species belongs to the resident birds in Sri Lanka.
+
      
-    | column | meaning |
-    |--------|---------|
-    | Family | Family of the species |
-    | SCIENTIFIC NAME | scientific name of the species |
-    | NCS 2021 | National conservation status of the species according to the [MoE, 2021](https://www.scribd.com/document/946707834/National-Birds-Red-List-Book) |
-    | HV_Length | Head-to-vent length of the species (Warakagoda et al., 2012) |
-    | distribution score | Number of zones where the particular species occurs in Sri Lanka as a proxy for the realized climatic niche of the species |
+| column | meaning |
+|--------|---------|
+| Family | Family of the species |
+| SCIENTIFIC NAME | scientific name of the species |
+| NCS 2021 | National conservation status of the species according to the [MoE, 2021](https://www.scribd.com/document/946707834/National-Birds-Red-List-Book) |
+| HV_Length | Head-to-vent length of the species (Warakagoda et al., 2012) |
+| distribution score | Number of zones where the particular species occurs in Sri Lanka as a proxy for the realized climatic niche of the species |
 
 
-   * [Fish.csv](./data/Fish.csv) Table representing the species belongs to the fish in Sri Lanka
-    | column | meaning |
-    |--------|---------|
-    | Family | Family of the species |
-    | Species | scientific name of the species |
-    | NCS 2020 | National conservation status of the species according to the [Goonatilake et al., 2020](https://www.researchgate.net/publication/340023647_The_National_Red_List_of_Sri_Lanka_Assessment_of_the_Threat_Status_of_the_Freshwater_Fishes_of_Sri_Lanka_2020) |
-    | body size  | body size of the species (Warakagoda et al., 2012) |
-    | no of zones | Number of zones where the particular species occurs in Sri Lanka as a proxy for the realized climatic niche of the species |
+   * [Fish.csv](./data/Fish.csv) Table representing the species belongs to the fish in Sri Lanka.
 
-   * [Frog.csv](./data/Frog.csv) Table representing the species belongs to the frogs and toads in Sri Lanka
-    | column | meaning |
-    |--------|---------|
-    | Family | Family of the species |
-    | Scientific Name | scientific name of the species |
-    | NCS 2012 | National conservation status of the species according to the [MoE, 2012](https://www.cea.lk/web/images/pdf/redlist2012.pdf) |
-    | Body Size | Head-to-vent length of the species (Silva et al., 2022) |
-    | No of zones | Number of zones where the particular species occurs in Sri Lanka as a proxy for the realized climatic niche of the species |
+
+| column | meaning |
+|--------|---------|
+| Family | Family of the species |
+| Species | scientific name of the species |
+| NCS 2020 | National conservation status of the species according to the [Goonatilake et al., 2020](https://www.researchgate.net/publication/340023647_The_National_Red_List_of_Sri_Lanka_Assessment_of_the_Threat_Status_of_the_Freshwater_Fishes_of_Sri_Lanka_2020) |
+| body size  | body size of the species (Warakagoda et al., 2012) |
+| no of zones | Number of zones where the particular species occurs in Sri Lanka as a proxy for the realized climatic niche of the species |
+
+   * [Frog.csv](./data/Frog.csv) Table representing the species belongs to the frogs and toads in Sri Lanka.
+
+
+| column | meaning |
+|--------|---------|
+| Family | Family of the species |
+| Scientific Name | scientific name of the species |
+| NCS 2012 | National conservation status of the species according to the [MoE, 2012](https://www.cea.lk/web/images/pdf/redlist2012.pdf) |
+| Body Size | Head-to-vent length of the species (Silva et al., 2022) |
+| No of zones | Number of zones where the particular species occurs in Sri Lanka as a proxy for the realized climatic niche of the species |
   
-   * [Mammals.csv](./data/Mammals.csv) Table representing the species belongs to the terrestrial mammals in Sri Lanka
-    | column | meaning |
-    |--------|---------|
-    | Family | Family of the species |
-    | Scientific Name | scientific name of the species |
-    | NCS 2012 | National conservation status of the species according to the [MoE, 2012](https://www.cea.lk/web/images/pdf/redlist2012.pdf) |
-    | body size | Head-to-vent length of the species (Kotagama et al., 2019) |
-    | wingspan | Wingspan of the bat species |
-    | no of zone | Number of zones where the particular species occurs in Sri Lanka as a proxy for the realized climatic niche of the species |
-
-   * [Reptiles.csv](./data/Reptiles.csv). Table representing the species belongs to the reptiles except the snakes in Sri Lanka
-    | column | meaning |
-    |--------|---------|
-    | Family | Family of the species |
-    | Scientific Name | scientific name of the species |
-    | NCS.2012 | National conservation status of the species according to the [MoE, 2012](https://www.cea.lk/web/images/pdf/redlist2012.pdf) |
-    | Body Size | Head-to-tail length of the species (Silva & Ukuwela, 2017) |
-    | Zone Score | Number of zones where the particular species occurs in Sri Lanka as a proxy for the realized climatic niche of the species |
+   * [Mammals.csv](./data/Mammals.csv) Table representing the species belongs to the terrestrial mammals in Sri Lanka.
 
 
-   * [Snakes.csv](./data/Snakes.csv). Table representing the species belongs to the snakes in Sri Lanka
-    | column | meaning |
-    |--------|---------|
-    | Family | Family of the species |
-    | Scientific Name | scientific name of the species |
-    | NCS.2012 | National conservation status of the species according to the [MoE, 2012](https://www.cea.lk/web/images/pdf/redlist2012.pdf) |
-    | Body Size | Head-to-tail length of the species (Somaweera et al., 2023) |
-    | no.of.zone | Number of zones where the particular species occurs in Sri Lanka as a proxy for the realized climatic niche of the species |
+| column | meaning |
+|--------|---------|
+| Family | Family of the species |
+| Scientific Name | scientific name of the species |
+| NCS 2012 | National conservation status of the species according to the [MoE, 2012](https://www.cea.lk/web/images/pdf/redlist2012.pdf) |
+| body size | Head-to-vent length of the species (Kotagama et al., 2019) |
+| wingspan | Wingspan of the bat species |
+| no of zone | Number of zones where the particular species occurs in Sri Lanka as a proxy for the realized climatic niche of the species |
+
+   * [Reptiles.csv](./data/Reptiles.csv). Table representing the species belongs to the reptiles except the snakes in Sri Lanka.
+
+
+| column | meaning |
+|--------|---------|
+| Family | Family of the species |
+| Scientific Name | scientific name of the species |
+| NCS.2012 | National conservation status of the species according to the [MoE, 2012](https://www.cea.lk/web/images/pdf/redlist2012.pdf) |
+| Body Size | Head-to-tail length of the species (Silva & Ukuwela, 2017) |
+| Zone Score | Number of zones where the particular species occurs in Sri Lanka as a proxy for the realized climatic niche of the species |
+
+
+   * [Snakes.csv](./data/Snakes.csv). Table representing the species belongs to the snakes in Sri Lanka.
+
+
+| column | meaning |
+|--------|---------|
+| Family | Family of the species |
+| Scientific Name | scientific name of the species |
+| NCS.2012 | National conservation status of the species according to the [MoE, 2012](https://www.cea.lk/web/images/pdf/redlist2012.pdf) |
+| Body Size | Head-to-tail length of the species (Somaweera et al., 2023) |
+| no.of.zone | Number of zones where the particular species occurs in Sri Lanka as a proxy for the realized climatic niche of the species |
 
 ### Figures
 
