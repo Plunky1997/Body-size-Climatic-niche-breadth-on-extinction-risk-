@@ -34,7 +34,7 @@ Few studies have focused on assessing the role of intrinsic traits in determinin
 | Family | Family of the species |
 | Species | scientific name of the species |
 | NCS 2020 | National conservation status of the species according to the [Goonatilake et al., 2020](https://www.researchgate.net/publication/340023647_The_National_Red_List_of_Sri_Lanka_Assessment_of_the_Threat_Status_of_the_Freshwater_Fishes_of_Sri_Lanka_2020) |
-| body size  | body size of the species (Warakagoda et al., 2012) |
+| body size  | body size of the species (Ramani Shirantha 2021) |
 | no of zones | Number of zones where the particular species occurs in Sri Lanka as a proxy for the realized climatic niche of the species |
 
    * [Frog.csv](./data/Frog.csv) Table representing the species belongs to the frogs and toads in Sri Lanka.
@@ -45,7 +45,7 @@ Few studies have focused on assessing the role of intrinsic traits in determinin
 | Family | Family of the species |
 | Scientific Name | scientific name of the species |
 | NCS 2012 | National conservation status of the species according to the [MoE, 2012](https://www.cea.lk/web/images/pdf/redlist2012.pdf) |
-| Body Size | Head-to-vent length of the species (Silva et al., 2022) |
+| Body Size | Head-to-vent length of the species (Silva et al. 2022) |
 | No of zones | Number of zones where the particular species occurs in Sri Lanka as a proxy for the realized climatic niche of the species |
   
    * [Mammals.csv](./data/Mammals.csv) Table representing the species belongs to the terrestrial mammals in Sri Lanka.
@@ -93,3 +93,47 @@ Few studies have focused on assessing the role of intrinsic traits in determinin
 ### Body-size-Climatic-niche-breadth-on-extinction-risk-.Rproj
 
 R Project for organizing/accessing data and code in RStudio IDE
+
+### References
+
+1. Goonatilake, S., Fernando, M., Kotagama, O., Perera, N.,
+   Vidanage, S., Weerakoon, D., and Máiz-Tomé, L. (2020).
+   *The National Red List of Sri Lanka: Assessment of the
+   Threat Status of the Freshwater Fishes of Sri Lanka.*
+
+2. Kotagama, S., Goonatilake, S. d. A., and Ratnavira, G. (2019).
+   *Pictorial Pocket Guide to the Mammals of Sri Lanka.*
+   4th ed. Department of Zoology and Environmental Sciences,
+   University of Colombo, Sri Lanka.
+
+3. Ministry of Environment (MoE). (2012).
+   *The National Red List 2012 of Sri Lanka: Conservation
+   Status of the Fauna and Flora.*
+   Ministry of Environment, Colombo, Sri Lanka.
+
+4. Ministry of Environment (MoE). (2021).
+   *The National Red List 2021: Conservation Status of
+   the Birds of Sri Lanka.*
+   Biodiversity Secretariat, Ministry of Environment,
+   Battaramulla, Sri Lanka.
+
+5. Ramani Shirantha, R. R. A. (2021).
+   *A Field Guide to the Fishes in Freshwaters of Sri Lanka.*
+   Department of Wildlife Conservation, Colombo, Sri Lanka.
+
+6. Silva, A., and Ukuwela, K. (2017).
+   *A Naturalist’s Guide to the Reptiles of Sri Lanka.*
+   John Beaufoy Publishing.
+
+7. Silva, A., Ukuwela, K., and Chathuranga, D. (2022).
+   *A Photographic Field Guide to the Amphibians of Sri Lanka.*
+   John Beaufoy Publishing.
+
+8. Somaweera, R., Wijayasekara, S., and Bandara, S. (2023).
+   *ශ්‍රී ලංකාවේ සර්පයින්.*
+   2nd ed. National Library, Sri Lanka.
+
+9. Warakagoda, D., Inskipp, C., Inskipp, T., and Grimmett, R.
+   (2012). *Birds of Sri Lanka.*
+   Christopher Helm, an imprint of Bloomsbury Publishing,
+   London, UK.
